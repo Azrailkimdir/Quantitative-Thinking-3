@@ -22,11 +22,11 @@ Key Findings
 ---
 The analysis showed that lift increases significantly as airspeed increases.
 
-One of the most interesting observations was that lift does not increase at the same rate as speed. Small increases in airspeed produced much larger increases in lift force.
+What surprised me most was that lift does not increase at the same rate as speed. Even a relatively small increase in airspeed produced a much larger increase in lift force.
 
-This happens because lift is proportional to the square of velocity.
+This happened because velocity is squared in the lift equation.
 
-The results demonstrated how a relatively small change in speed can have a major effect on aircraft performance.
+The results helped me better understand why airspeed is one of the most important factors affecting flight performance.
 
 Aerospace Concepts
 ---
@@ -47,13 +47,13 @@ Skills Demonstrated
   
 What I Learned
 ---
-Before working on this analysis, I understood that faster aircraft generally generate more lift.
+Before working on this analysis, I knew that faster aircraft generally generate more lift.
 
 However, I did not realize how strongly lift depends on airspeed.
 
 The results showed that doubling airspeed does not simply double lift. Instead, lift increases much more rapidly because velocity is squared in the lift equation.
 
-This helped me better understand one of the most important concepts in aerodynamics and aircraft performance.
+This helped me better understand one of the basic ideas behind aerodynamics and aircraft flight.
 
 Future Improvements
 ---
