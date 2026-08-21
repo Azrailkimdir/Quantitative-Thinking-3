@@ -7,11 +7,11 @@ How does airspeed affect lift force?
 
 ## Analysis Parameters
 Air Density:
-- 1.225 kg/m³
+ - 1.225 kg/m³
 Wing Area:
-- 30 m²
+ - 30 m²
 Lift Coefficient:
-- 0.85
+ - 0.85
 Lift Equation:
 L = 0.5 × ρ × V² × S × CL
 
