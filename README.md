@@ -78,8 +78,8 @@ Small increases in speed can produce much larger increases in lift.
 
 Project Files
 ---
-- Excel Spreadsheet[Excel Spreadsheet](Lift_Analysis.xlsx)
-- Data Visualization[Data Visualization](Lift_Comparison.png)
+- Excel Spreadsheet [Excel Spreadsheet](Lift_Analysis.xlsx)
+- Data Visualization [Data Visualization](Lift_Comparison.png)
 - Engineering Notes [Engineering Notes](Quantitative_Thinking_3_Engineering_Notebook.pdf)
 
 Author
